@@ -1,0 +1,20 @@
+{
+  "name": "longhand",
+  "version": "4.2.0",
+  "description": "Makes Claude write like a person from the first word, fixes drafts that read as AI-written, and judges whether a text was written by a model",
+  "author": {
+    "name": "cwaku"
+  },
+  "repository": "https://github.com/cwaku/longhand",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "humanizer",
+    "prose",
+    "style",
+    "ai-writing",
+    "editing",
+    "hooks",
+    "longhand"
+  ]
+}

@@ -1,0 +1,119 @@
+<!doctype html>
+<!-- Source of docs/banner-light.png and docs/banner-dark.png. render.sh builds both. -->
+<html>
+<head>
+<meta charset="utf-8">
+<title>Longhand banner</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Homemade+Apple&family=Courier+Prime&family=Archivo:wght@400;700&family=JetBrains+Mono:wght@400&display=block">
+<style>
+  :root {
+    --paper: #f7f4ea; --rule: #c3d0de; --margin: #d9564a; --ink: #1d2f5c;
+    --typed: #5d6270; --soft: #5f6472; --chip: #fffdf6; --chip-line: #cfcdc0;
+    --edge: #d8d4c4; --metal: #1d2f5c; --metal-cut: #f7f4ea; --fix: #c8372b;
+  }
+  .dark {
+    --paper: #12182a; --rule: #222d47; --margin: #8c3d3b; --ink: #f2eee1;
+    --typed: #8d95a8; --soft: #a3aabb; --chip: #1a2238; --chip-line: #33405f;
+    --edge: #2a3553; --metal: #f2eee1; --metal-cut: #12182a; --fix: #ff7a66;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { background: transparent; }
+  .banner {
+    position: relative; width: 1280px; height: 400px; overflow: hidden;
+    border-radius: 32px; background: var(--paper);
+  }
+  .banner::after {
+    content: ""; position: absolute; inset: 0; border-radius: 32px;
+    border: 1px solid var(--edge);
+  }
+  svg.art { position: absolute; inset: 0; }
+  .label {
+    position: absolute; left: 332px; top: 38px; color: var(--fix);
+    font: 400 15px "JetBrains Mono"; letter-spacing: 6px;
+  }
+  .title {
+    font: 400 94px "Homemade Apple"; fill: var(--ink);
+    stroke: var(--ink); stroke-width: 2.2; stroke-linejoin: round;
+  }
+  .tagline {
+    position: absolute; left: 332px; top: 249px; color: var(--soft);
+    font: 400 24px "Archivo"; white-space: nowrap;
+  }
+  .chips { position: absolute; left: 330px; top: 301px; display: flex; gap: 12px; }
+  .chips span {
+    padding: 0 18px; height: 38px; line-height: 36px; border-radius: 19px;
+    border: 1px solid var(--chip-line); background: var(--chip); color: var(--ink);
+    font: 400 15px/36px "JetBrains Mono"; white-space: nowrap;
+  }
+  .edits { position: absolute; left: 944px; top: 0; }
+  .edit { position: absolute; left: 0; white-space: nowrap; }
+  .edit .typed {
+    position: relative; display: inline-block; color: var(--typed);
+    font: 400 21px "Courier Prime";
+  }
+  .edit .typed svg { position: absolute; left: -6px; top: 2px; overflow: visible; }
+  .edit .hand {
+    position: absolute; color: var(--fix); font: 400 23px/1 "Homemade Apple";
+    -webkit-text-stroke: .4px var(--fix);
+  }
+  .url {
+    position: absolute; right: 40px; bottom: 24px; color: var(--soft);
+    font: 400 16px "Archivo";
+  }
+  .url b { color: var(--ink); font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="banner" id="banner">
+  <svg class="art" width="1280" height="400" viewBox="0 0 1280 400" fill="none">
+    <g stroke="var(--rule)" stroke-width="1">
+      <path d="M0 40H1280M0 80H1280M0 120H1280M0 160H1280M0 200H1280M0 240H1280M0 280H1280M0 320H1280M0 360H1280"/>
+    </g>
+    <path d="M292 0V400" stroke="var(--margin)" stroke-width="1.5"/>
+
+    <text class="title" x="338" y="166">Longhand</text>
+
+    <!-- The line the pen has just written, ending at the tip of the nib. -->
+    <path d="M-12 318 C 14 316 44 250 34 224 C 26 206 12 236 18 280 C 22 316 40 324 56 306
+             C 78 280 88 236 78 222 C 68 208 56 240 62 282 C 66 316 82 322 96 306 C 104 296 110 300 116 306"
+          stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- The nib, drawn pointing down with its tip at 0,0, then turned. -->
+    <g transform="translate(116 306) rotate(24) scale(.94)">
+      <path d="M0 0 C -5 -26 -35 -62 -35 -108 C -35 -134 -28 -150 -24 -166 L 24 -166 C 28 -150 35 -134 35 -108 C 35 -62 5 -26 0 0 Z" fill="var(--metal)"/>
+      <path d="M0 -8 V-96" stroke="var(--metal-cut)" stroke-width="3"/>
+      <circle cx="0" cy="-103" r="8.5" fill="var(--metal-cut)"/>
+      <path d="M-25.5 -146 C -10 -139 10 -139 25.5 -146" stroke="var(--metal-cut)" stroke-width="3"/>
+      <rect x="-29" y="-190" width="58" height="19" rx="5" fill="var(--fix)"/>
+      <path d="M-31 -196 H31 L38 -400 H-38 Z" fill="var(--metal)"/>
+    </g>
+  </svg>
+
+  <div class="label">CLAUDE CODE PLUGIN</div>
+  <div class="tagline">Claude writes like a person, from the first word.</div>
+  <div class="chips">
+    <span>write it</span><span>fix a draft</span><span>spot AI text</span><span>check.py</span>
+  </div>
+
+  <div class="edits">
+    <div class="edit" style="top: 101px">
+      <div class="typed">utilized<svg width="112" height="22"><path d="M0 13 C 30 8 70 15 112 9" stroke="var(--fix)" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></div>
+      <div class="hand" style="left: 26px; top: -33px">used</div>
+    </div>
+    <div class="edit" style="top: 181px">
+      <div class="typed">testing was conducted<svg width="276" height="22"><path d="M0 10 C 70 15 170 6 276 12" stroke="var(--fix)" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></div>
+      <div class="hand" style="left: 60px; top: -33px">we tested it</div>
+    </div>
+    <div class="edit" style="top: 261px">
+      <div class="typed">serves as<svg width="126" height="22"><path d="M0 12 C 40 7 80 14 126 8" stroke="var(--fix)" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></div>
+      <div class="hand" style="left: 48px; top: -33px">is</div>
+    </div>
+  </div>
+
+  <div class="url">github.com/<b>cwaku/longhand</b></div>
+</div>
+<script>
+  if (location.hash === "#dark") document.getElementById("banner").classList.add("dark");
+</script>
+</body>
+</html>

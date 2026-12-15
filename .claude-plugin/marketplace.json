@@ -1,0 +1,17 @@
+{
+  "name": "longhand",
+  "owner": {
+    "name": "cwaku"
+  },
+  "metadata": {
+    "description": "Longhand: a writing skill for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "longhand",
+      "version": "4.2.0",
+      "source": "./plugin",
+      "description": "Makes Claude write like a person from the first word, fixes drafts that read as AI-written, and judges whether a text was written by a model"
+    }
+  ]
+}
