@@ -1,9 +1,33 @@
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
   <img alt="Longhand: a Claude Code plugin that makes Claude write like a person, from the first word" src="docs/banner-light.png" width="100%">
 </picture>
+</p>
 
-[![tests](https://github.com/cwaku/longhand/actions/workflows/tests.yml/badge.svg)](https://github.com/cwaku/longhand/actions/workflows/tests.yml)
+<p align="center">
+  <a href="https://github.com/cwaku/longhand/actions/workflows/tests.yml"><img alt="tests" src="https://img.shields.io/github/actions/workflow/status/cwaku/longhand/tests.yml?branch=main&label=tests&labelColor=1d2f5c"></a>
+  <a href="https://github.com/cwaku/longhand/releases/latest"><img alt="latest release" src="https://img.shields.io/github/v/release/cwaku/longhand?label=release&labelColor=1d2f5c&color=c8372b"></a>
+  <a href="plugin/skills/longhand/references/patterns.md"><img alt="more than 30 patterns" src="https://img.shields.io/badge/patterns-30%2B-c8372b?labelColor=1d2f5c"></a>
+  <a href="#changing-the-rules"><img alt="0 em dashes" src="https://img.shields.io/badge/em_dashes-0-c8372b?labelColor=1d2f5c"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-c8372b?labelColor=1d2f5c"></a>
+</p>
+
+<p align="center">
+  <a href="#install"><img alt="Install in Claude Code" src="https://img.shields.io/badge/install_in-Claude_Code-c8372b?style=for-the-badge&logo=claude&logoColor=white&labelColor=1d2f5c"></a>
+  <a href="https://github.com/cwaku/longhand/releases/latest"><img alt="Download for claude.ai" src="https://img.shields.io/badge/download_for-claude.ai-c8372b?style=for-the-badge&logo=claude&logoColor=white&labelColor=1d2f5c"></a>
+</p>
+
+<p align="center">
+  <b><a href="#what-changes">What changes</a></b> ·
+  <b><a href="#what-the-hooks-do">Hooks</a></b> ·
+  <b><a href="#changing-the-rules">Change the rules</a></b> ·
+  <b><a href="#the-checker-on-its-own">Checker</a></b> ·
+  <b><a href="#limits">Limits</a></b> ·
+  <b><a href="#where-the-rules-come-from">Sources</a></b>
+</p>
+
+---
 
 Longhand is a writing skill for Claude. It's for people who read a lot of what Claude writes, or send it to others, and are tired of it sounding like AI. It does three jobs:
 
@@ -114,4 +138,27 @@ Bug reports, new patterns and fixes are welcome. [CONTRIBUTING.md](CONTRIBUTING.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The three examples adapted from Wikipedia stay under CC BY-SA 4.0.
+
+---
+
+<p align="center">
+  <b><a href="#install">Install</a></b> ·
+  <b><a href="plugin/skills/longhand/references/patterns.md">Pattern catalog</a></b> ·
+  <b><a href="CHANGELOG.md">Changelog</a></b> ·
+  <b><a href="CONTRIBUTING.md">Contributing</a></b> ·
+  <b><a href="SECURITY.md">Security</a></b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/cwaku/longhand"><img alt="Star Longhand on GitHub" src="https://img.shields.io/badge/star-Longhand-c8372b?logo=github&logoColor=white&labelColor=1d2f5c"></a>
+  <a href="https://github.com/cwaku"><img alt="Follow @cwaku on GitHub" src="https://img.shields.io/badge/follow-%40cwaku-c8372b?logo=github&logoColor=white&labelColor=1d2f5c"></a>
+</p>
+
+<p align="center">
+  <sub>Made by <a href="https://github.com/cwaku">@cwaku</a>, who also makes <a href="https://github.com/cwaku/belay">Belay</a>, a Claude Code plugin for long sessions and subagents.</sub>
+</p>
+
+<p align="center">
+  <sub>Unofficial. Not affiliated with or endorsed by Anthropic.</sub>
+</p>
