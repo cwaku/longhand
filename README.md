@@ -153,6 +153,7 @@ Bug reports, new patterns and fixes are welcome. [CONTRIBUTING.md](CONTRIBUTING.
 <p align="center">
   <a href="https://github.com/cwaku/longhand"><img alt="Star Longhand on GitHub" src="https://img.shields.io/badge/star-Longhand-c8372b?logo=github&logoColor=white&labelColor=1d2f5c"></a>
   <a href="https://github.com/cwaku"><img alt="Follow @cwaku on GitHub" src="https://img.shields.io/badge/follow-%40cwaku-c8372b?logo=github&logoColor=white&labelColor=1d2f5c"></a>
+  <a href="https://www.linkedin.com/in/rickymormor/"><img alt="Connect with Ricky Mormor on LinkedIn" src="https://img.shields.io/badge/connect-LinkedIn-c8372b?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMiAwaDIwYTIgMiAwIDAgMSAyIDJ2MjBhMiAyIDAgMCAxLTIgMkgyYTIgMiAwIDAgMS0yLTJWMmEyIDIgMCAwIDEgMi0yek00IDl2MTFoMy41Vjl6TTUuNzUgMy42YTIgMiAwIDEgMCAwIDQuMSAyIDIgMCAwIDAgMC00LjF6TTkuNSA5djExSDEzdi01LjVjMC0zIDMuNS0zIDMuNSAwVjIwSDIwdi02LjVjMC01LTUtNS41LTctM1Y5eiIvPjwvc3ZnPg%3D%3D&labelColor=1d2f5c"></a>
 </p>
 
 <p align="center">
